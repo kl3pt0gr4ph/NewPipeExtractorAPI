@@ -1,5 +1,5 @@
 # Build stage
-FROM maven:3.9-eclipse-temurin-25-alpine AS builder
+FROM maven:3.10.0-eclipse-temurin-27-alpine AS builder
 WORKDIR /build
 
 COPY app/pom.xml ./
